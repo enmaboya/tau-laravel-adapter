@@ -1,0 +1,22 @@
+{
+    "name": "enmaboya/tau-laravel-adapter",
+    "description": "Streaming React responses for Laravel",
+    "version": "0.0.1",
+    "type": "library",
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^13.17"
+    },
+    "autoload": {
+        "psr-4": {
+            "Tau\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Tau\\TauServiceProvider"
+            ]
+        }
+    }
+}
